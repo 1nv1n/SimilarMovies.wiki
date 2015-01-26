@@ -19,8 +19,8 @@ Planned Updates:
 - Find Similar Movies infinitely (Maybe)
 
 Bugs:
-[X] Multi-line submit crashes the App
-[ ] Legit 25+ character length movie names are not currently allowed
+- [Fixed] Multi-line submit crashes the App
+- Legit 25+ character length movie names are not currently allowed
 
 Fixes:
 - Enter as Send Key enabled
